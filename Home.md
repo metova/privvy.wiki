@@ -14,9 +14,6 @@ It looks like this (sans the Mapper and ViewModel, which are critical, but behav
 
 <img src="https://github.com/jackmalpo/Sliver/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
 
-##Presenter
-Whereas the View takes care of the "what", the Presenter is in charge of the "how". The Presenter contains the majority of business logic in the application in its attempt to decide how to "present" the data. If the Presenter needs any additional data or resource to complete its decision making, it calls upon the Interactor, to which it has a direct reference, in order to resolve such things. In essence, the Presenter assembles all the necessary pieces together, and puts them in a nice package for the View -- not caring in the slightest where the pieces are coming from. The disconnect between business model and ViewModel (more to come) is reconciled in the Presenter as well (and ONLY in the Presenter), via the Mapper (more to come). 
-
 ##Interactor
 The Interactor's purpose is to coordinate external dependencies. This can refer to actions such as fetching data from the database, requesting data from the network (or sat), or notifying the router to transition. There is minimal logic in this class, as it mostly serves as the middle man between the Presenter and the data, shielding the Presenter from any of the underlying implementation.
 
