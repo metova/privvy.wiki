@@ -14,9 +14,6 @@ It looks like this (sans the Mapper and ViewModel, which are critical, but behav
 
 <img src="https://github.com/jackmalpo/Sliver/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
 
-##Mapper
-Mappers are single responsibility units which convert a specific database model to a specific ViewModel. They are employed by the Presenter of the same Sliver Component. Mappers should be used in the Rx stream between a Presenter and an Interactor.
-
 ## The Principle of Data Immutability
 //todo
 
