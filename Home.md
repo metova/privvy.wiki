@@ -13,27 +13,3 @@ With Sliver, we can migrate all of our business logic out of our views and unit 
 It looks like this (sans the Mapper and ViewModel, which are critical, but behave more like utilities):
 
 <img src="https://github.com/jackmalpo/Sliver/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
-
-## The Principle of Data Immutability
-//todo
-
-##The Role of Dagger
-//todo
-
-##The Role of Rx
-//todo
-
-##AutoValue
-//todo
-
-##Testing
-//todo
-
-##Package Structure
-//todo
-
-##Various Musts
-//todo
-
-##Notes
-//todo
