@@ -14,9 +14,6 @@ It looks like this (sans the Mapper and ViewModel, which are critical, but behav
 
 <img src="https://github.com/jackmalpo/Sliver/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
 
-##Interactor
-The Interactor's purpose is to coordinate external dependencies. This can refer to actions such as fetching data from the database, requesting data from the network (or sat), or notifying the router to transition. There is minimal logic in this class, as it mostly serves as the middle man between the Presenter and the data, shielding the Presenter from any of the underlying implementation.
-
 ##Router
 Routers are fairly self-evident: they route to an external Host Component (Activity), or they transition Fragments. If a view on the screen needs to change, the Interactor communicates this to the Router, and the Router makes it happen.
 
