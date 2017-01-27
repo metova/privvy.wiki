@@ -1,5 +1,3 @@
-<a href="url">link text</a>
-
 <ul>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki">Overview</a></li>
 <li><b>Sliver Component</b></li>
