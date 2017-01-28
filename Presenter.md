@@ -6,12 +6,11 @@ This is the minimal amount of code that goes into a Presenter:
 ```java
 class SkeletonPresenter extends BasePresenter<SkeletonContract.View, SkeletonContract.Interactor> implements SkeletonContract.Presenter {
 
-    //If you need a mapper, which you 99% will need
-    //SkeletonMapper mapper;
+    SkeletonMapper mapper;
 
     SkeletonPresenter(SkeletonContract.Interactor interactor) {
         super(interactor);
-        //mapper = new SkeletonMapper();
+        mapper = new SkeletonMapper();
     }
 
     //This method comes from the BasePresenter abstract class. It gets implicitly called when the Presenter
