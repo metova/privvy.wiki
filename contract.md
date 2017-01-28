@@ -10,7 +10,7 @@ interface SkeletonContract extends Contract {
 
     interface View extends Contract.View {
         //View methods go here
-        //eg. void displayNumber();
+        //eg. void displayNumber(NumberViewModel number);
     }
 
     //Presenters need to hold a reference to a generic View, so these need to be typed
