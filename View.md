@@ -1,14 +1,15 @@
 #View
 This is either an Activity or Fragment. These are dumb classes whose only purpose is to hold the references to the widgets from the XML. It simply receives UI events, such as a click, and passes them off to be handled elsewhere (its presenter). There is minimal to no logic in the entire class due to this delegation of responsibility. In addition to the references to the widgets, the View needs a reference to its Presenter, which it gets from the Host component (more on Dagger to come).
 
+There is some boilerplate that goes into a Sliver View that would be better suited in a base class, but due to the current Refclient hierarchy of extensions, this wasn't immediately possible. This inconvenience will be phased out as Sliver's relationship with the project evolves.
+
 Example of a Skeleton View is below. Every portion of this code is necessary:
 
 ```java
 import ....
 
 /**
-* Views must implement their Component-specific Contract's View interface in order to be referenced 
-* in the BasePresenter
+* Views must implement their Component-specific Contract's View interface
 **/
 public class SkeletonFragment extends Fragment implements SkeletonContract.View {
 
@@ -34,12 +35,17 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
     public void onViewCreated(View view, @Nullable Bundle savedInstanceState) {
         super.onViewCreated(view, savedInstanceState);
         ButterKnife.bind(this, view);
+
+        //Setting the View is required for the Presenter to know who is fulfilling the View Contract
+        //In an Activity, one would call this method in the onCreate callback, after setContentView
         presenter.setView(this);
     }
 
     @Override
     public void onDestroyView() {
         super.onDestroyView();
+
+        //This is to clear the reference to the View to prevent memory leaks
         presenter.onDestroyView();
     }
 
