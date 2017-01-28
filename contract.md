@@ -9,17 +9,17 @@ A skeleton Contract looks like this:
 interface SkeletonContract extends Contract {
 
     interface View extends Contract.View {
-        //View methods go here
+        //View methods
         //eg. void displayNumber(NumberViewModel number);
     }
 
     //Presenters need to hold a reference to a generic View, so these need to be typed
     interface Presenter extends Contract.Presenter<View> {
-        //Presenter methods go here
+        //Presenter methods
     }
 
     interface Interactor extends Contract.Interactor {
-        //Interactor methods go here
+        //Interactor methods
     }
 
     interface Router {
