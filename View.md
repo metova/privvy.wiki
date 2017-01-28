@@ -1,5 +1,5 @@
 #View
-This is either an Activity or Fragment. These are dumb classes whose only purpose is to hold the references to the widgets from the XML. It simply receives UI events, such as a click, and passes them off to be handled elsewhere (its presenter). There is minimal to no logic in the entire class due to this delegation of responsibility. In addition to the references to the widgets, the View needs a reference to its Presenter, which it gets from the Host component (more on Dagger to come).
+Views are either an Activity or Fragment. Views are dumb classes whose only purpose is to hold the references to the widgets from the XML. They simply receive UI events, such as a click, and pass them off to be handled elsewhere (their presenter). There is minimal to no logic in the entire class due to this delegation of responsibility. In addition to the references to the widgets, Views need a reference to their Presenter, which they get from the Host component (more on Dagger to come).
 
 There is some boilerplate that goes into a Sliver View that would be better suited in a base class, but due to the current Refclient hierarchy of extensions, this wasn't immediately possible. This inconvenience will be phased out as Sliver's relationship with the project evolves.
 
