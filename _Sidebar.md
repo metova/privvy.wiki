@@ -17,7 +17,7 @@
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/rx">The Role of Rx</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/autovalue">ViewModels and AutoValue</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/testing">Testing</a></li>
-<li><a href="https://github.com/jackmalpo/Sliver/wiki/package">Package Structure</a></li>
+<li><a href="https://github.com/jackmalpo/Sliver/wiki/Package-Structure">Package Structure</a></li>
 </ul>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/musts">Various "Musts"</a></li>
 </ul>
