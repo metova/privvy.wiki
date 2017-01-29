@@ -18,6 +18,7 @@
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/autovalue">ViewModels and AutoValue</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/testing">Testing</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/Package-Structure">Package Structure</a></li>
+<li><a href="https://github.com/jackmalpo/Sliver/wiki/naming">Naming</a></li>
 </ul>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/musts">Various "Musts"</a></li>
 </ul>
