@@ -1,4 +1,4 @@
-#Privvy: The new Android UI Architecture
+#Privvy: The new Android UI architecture
 
 ##Overview
 Privvy is based off of a popular iOS architecture called VIPER, an acronym for "View Interactor Presenter Entity Router", which in turn was based off of the more platform agnostic MVP architecture. Privvy is basically an anagram of VIPER with a slight twist. In our case it stands for "Presenter Router Interactor View Viewmodel Yoke". While Android doesn't need to address the same exact problems as iOS, the separation of responsibility that VIPER (Privvy) provides holds true regardless of platform. <br><br>
