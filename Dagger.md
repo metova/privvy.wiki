@@ -2,7 +2,8 @@
 
 Privvy relies heavily on Dagger in order to create the various Privvy components. Let's walk through the implementation details of this setup so you can see how to get up and running with a new Privvy component.
 
-***Note*** - It is highly recommended that you read and understand Dagger [SubComponents] (https://google.github.io/dagger/subcomponents.html) before reading further to avoid confusion.
+***Note*** - It is highly recommended that you read and understand Dagger [Subcomponents] (https://google.github.io/dagger/subcomponents.html) before reading further to avoid confusion.
 
 ___
 
+### ApplicationComponent ###
