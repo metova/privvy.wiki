@@ -1,1 +1,3 @@
 # AutoValue
+
+Reading the [Data Immutability](https://github.com/jackmalpo/Sliver/wiki/dataimmutability) and [ViewModels](https://github.com/jackmalpo/Sliver/wiki/viewmodels) pages provide the background as to why AutoValue is necessary. AutoValue is a Google library in its Auto project that was designed just for this purpose. Reference documentation can be seen here: https://github.com/google/auto/blob/master/value/userguide/index.md. 
