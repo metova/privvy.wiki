@@ -11,6 +11,8 @@ Sample:
 ```java
 public class NumberUpdateYokeImpl implements NumberUpdateYoke {
 
+    //This doesn't have to be a PublishSubject, but most of the time it will be
+    //PublishRelay is a PublishSubject that can't call onError or onSuccess
     private PublishRelay<Integer> numberSubject = PublishRelay.create();
 
     public NumberUpdateYokeImpl() {
