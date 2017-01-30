@@ -17,7 +17,11 @@ class SkeletonPresenter extends BasePresenter<SkeletonContract.View, SkeletonCon
     //calls setView(). Subscriptions are required to react to the Observables coming back from the Interactor
     @Override
     protected void setupSubscriptions() {
-        //no op
+        /*
+        addSubscriptions(
+                getInteractor().getNumber().subscribe(this::displayNumber)
+        );
+        */
     }
 
     //Other methods denoted in the SkeletonContract.Presenter would go here
