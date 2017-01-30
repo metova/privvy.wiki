@@ -14,7 +14,6 @@
 </ul>
 <li><b>Important Principles</b></li>
 <ul>
-<li><a href="https://github.com/jackmalpo/Sliver/wiki/dataimmutability">The Role of Data Immutability</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/dagger">The Role of Dagger</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/rx">The Role of Rx</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/autovalue">ViewModels and AutoValue</a></li>
