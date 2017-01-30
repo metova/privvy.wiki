@@ -14,3 +14,5 @@ The order of events would go as follows:
 4. When handling the event, the Decorators come up with the animation and pass back to the Presenters
 5. The Presenters give this information to the Views
 6. The Views animate
+
+Although the programmatic flow of this is captured within Privvy, the exact implementation is not yet fleshed out. More on this is coming.
