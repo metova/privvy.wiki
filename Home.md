@@ -11,6 +11,6 @@ With Sliver, we can migrate all of our business logic out of our views and unit 
 - ViewModel
 - Mapper
 
-It looks like this (sans the Mapper and ViewModel, which are critical, but behave more like utilities):
+It looks like this (sans the Mapper and ViewModel, which are critical, but don't affect the design of the diagram):
 
 <img src="https://github.com/jackmalpo/Sliver/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
