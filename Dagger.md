@@ -25,6 +25,24 @@ ___
 
 ## HostComponent ##
 
+So now let's look at the aforementioned HostComponent...
+
+```java
+@HostScope
+@Subcomponent(modules = {HostModule.class, YokeModule.class})
+public interface HostComponent {
+
+    PrivvyComponent newPrivvyComponent();
+
+    @Subcomponent.Builder
+    interface Builder {
+
+        HostComponent.Builder hostModule(HostModule module);
+
+        HostComponent build();
+    }
+}
+```
 
 
 
