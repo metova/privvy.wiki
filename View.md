@@ -51,5 +51,12 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
         presenter.onDestroyView();
     }
 
+    /* Additional Overriden Contract methods would go here
+    @Override
+    void displayNumber(NumberViewModel number) {
+        textView.setText(number.value());
+    }
+    */
+
 }
 ```
