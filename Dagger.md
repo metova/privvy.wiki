@@ -29,7 +29,7 @@ So now let's look at the aforementioned HostComponent...
 
 ```java
 @HostScope
-@Subcomponent(modules = {HostModule.class, YokeModule.class})
+@Subcomponent(modules = {HostModule.class, /* optional */ YokeModule.class})
 public interface HostComponent {
 
     PrivvyComponent newPrivvyComponent();
