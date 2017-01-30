@@ -1,6 +1,6 @@
 <ul>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki">Overview</a></li>
-<li><b>Sliver Component</b></li>
+<li><b>Privvy Components</b></li>
 <ul>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/contract">Contract</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/view">View</a></li>
