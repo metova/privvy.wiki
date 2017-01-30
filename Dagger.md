@@ -6,4 +6,17 @@ Privvy relies heavily on Dagger in order to create the various Privvy components
 
 ___
 
-### ApplicationComponent ###
+## ApplicationComponent ##
+
+```java
+@Singleton
+@Component(modules = {ApplicationModule.class})
+public interface ApplicationComponent {
+
+    HostComponent.Builder newHost();
+
+    FakeDb fakeDb();
+}
+```
+
+The role of Dagger starts in the `ApplicationComponent`. 
