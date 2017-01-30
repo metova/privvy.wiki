@@ -21,5 +21,6 @@
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/Package-Structure">Package Structure</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/naming">Naming</a></li>
 </ul>
+<li><a href="https://github.com/jackmalpo/Sliver/wiki/incorporating">Incorporating with REFCLIENT</a>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/musts">Various "Musts"</a></li>
 </ul>
