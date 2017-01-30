@@ -14,8 +14,6 @@ ___
 public interface ApplicationComponent {
 
     HostComponent.Builder newHost();
-
-    FakeDb fakeDb();
 }
 ```
 
