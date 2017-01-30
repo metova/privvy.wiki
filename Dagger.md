@@ -25,7 +25,7 @@ ___
 
 ## HostComponent ##
 
-So now let's look at the aforementioned HostComponent...
+So now let's look at the aforementioned `HostComponent`...
 
 ```java
 @HostScope
@@ -43,6 +43,28 @@ public interface HostComponent {
     }
 }
 ```
+
+and its corresponding `HostModule`
+
+```java
+@Module
+public class HostModule {
+
+    private final AppCompatActivity activity;
+
+    public HostModule(AppCompatActivity activity) {
+        this.activity = activity;
+    }
+
+    @Provides
+    @HostScope
+    AppCompatActivity provideActivity() {
+        return activity;
+    }
+}
+```
+
+
 
 
 
