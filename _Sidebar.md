@@ -9,6 +9,7 @@
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/router">Router</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/viewmodel">ViewModel</a></li>
 <li><a href="https://github.com/jackmalpo/Sliver/wiki/mapper">Mapper</a></li>
+<li><a href="https://github.com/jackmalpo/Sliver/wiki/yoke">Yoke</a></li>
 </ul>
 <li><b>Important Principles</b></li>
 <ul>
