@@ -1,2 +1,17 @@
 ##ViewModel
 A ViewModel is an immutable chunk of data that populates the View. It only contains the exact fields necessary to allow the View to be completed, therefore, a ViewModel is specific to the View around which it is designed. Its immutability is to prevent any discordance with the "single source of truth" that is the data source. This is critical in preventing unpredictable states in the application. To emphasize the importance of immutability, ViewModels in Sliver are AutoValue classes (more to come), which for all intents and purposes cannot be changed.
+
+Sample ViewModel:
+
+```java
+@AutoValue abstract class NumberViewModel {
+
+    public abstract int number();
+
+    //This is a required method
+    //Prepending AutoValue_ is required, as well
+    public static NumberViewModel create(int number) {
+        return new AutoValue_NumberViewModel(number);
+    }
+}
+```
