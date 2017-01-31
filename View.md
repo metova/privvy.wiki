@@ -48,6 +48,7 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
         super.onDestroyView();
 
         //This is to clear the reference to the View to prevent memory leaks
+        //This will also unsubscribe any RxJava Subscriptions in the Presenter.
         presenter.onDestroyView();
     }
 
