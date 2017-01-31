@@ -46,6 +46,10 @@ public interface HostComponent {
 
 The HostComponent is similar to the `ApplicationComponent` with a couple extra features. First off, instead of the `@Singleton` scope, you can see that it has a `@HostScope`. Any provides method in the `HostModule` or `YokeModule` annotated with `@HostScope` will return the same instance during the HostComponent's lifecycle.
 
+Also note that it is a `@Subcomponent`, not just a `@Component`. This means that the `HostComponent` inherits all of the dependencies of it's parent (in this case `ApplicationComponent`).
+
+Lastly, you'll see the `@Subcomponent.Builder` interface. This allows us to provide a custom Builder that can then be used to create our `HostComponent` instance. (Hint: Look back at our `ApplicationComponent` class and you'll see the method `HostComponent.Builder newHost();` which does exactly that.
+
 and its corresponding `HostModule`
 
 ```java
