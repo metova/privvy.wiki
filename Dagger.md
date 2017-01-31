@@ -146,17 +146,18 @@ ___
 Last, but not least, we have the individual Privvy implementations, each of which get their own component to build their dependency graph. Let's take this sample `ButtonComponent` that was injected into our `ButtonFragment` from the last section to use as an example:
 
 ```java
-@NumberScope
-@Subcomponent(modules = {NumberModule.class})
-public interface NumberComponent {
+@ButtonScope
+@Subcomponent(modules = {ButtonModule.class})
+public interface ButtonComponent {
 
-    NumberContract.Presenter presenter();
+    ButtonContract.Presenter presenter();
 
     @Subcomponent.Builder
     interface Builder {
-        Builder numberModule(NumberModule module);
 
-        NumberComponent build();
+        Builder buttonModule(ButtonModule module);
+
+        ButtonComponent build();
     }
 }
 ```
