@@ -1,5 +1,5 @@
 #View
-Views are tied to the Android framework (i.e. Activity, Fragment, etc). Views are dumb classes whose only purpose is to inflate layouts from XML, receive UI events (such as a click), and pass them off to be handled elsewhere (their Presenter). There is minimal to no logic in the entire class due to this delegation of responsibility. In addition to the references to the UI widgets, Views need a reference to their Presenter, which they get from the Host component (more on Dagger to come).
+Privvy Views refer to the view classes provided by the Android framework (i.e. Activity, Fragment, etc). Privvy Views, however, are dumb classes whose only purpose is to inflate layouts from XML, receive UI events (such as a click), and pass them off to be handled elsewhere (their Presenter). There is minimal to no logic in the entire class due to this delegation of responsibility. In addition to the references to the UI widgets, Views need a reference to their Presenter, which they get from the Host component (more on Dagger to come).
 
 There is some boilerplate that goes into a Privvy View that would be better suited in a base class. This will likely be an option in a future release.
 
@@ -23,7 +23,7 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
         super.onCreate(savedInstanceState);
 
         //The MainActivity is whoever the Host to this Fragment is
-        ((MainActivity) getActivity()).hostComponent.sliverComponent().inject(this);
+        ((MainActivity) getActivity()).hostComponent.privvyComponent().inject(this);
         presenter = mSkeletonComponent.presenter();
     }
 
@@ -55,8 +55,9 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
     @Override
     void displayNumber(NumberViewModel number) {
         textView.setText(number.value());
-    }
-    */
-
+    } */
+    
 }
 ```
+
+If a View holds a reference to any layout in need of an adapter, not much changes by way of architecture. The adapter would simply define a nested interface, and the View would be passed in as a callback to the adapter's constructor. In the event of a UI interaction, the View would handle that event and pass it to its Presenter, business as usual.
