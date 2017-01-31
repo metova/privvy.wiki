@@ -14,7 +14,7 @@ import ....
 public class SkeletonFragment extends Fragment implements SkeletonContract.View {
 
     @Inject
-    SkeletonComponent mSkeletonComponent;
+    SkeletonComponent skeletonComponent;
 
     private SkeletonContract.Presenter presenter;
 
@@ -24,7 +24,7 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
 
         //The MainActivity is whoever the Host to this Fragment is
         ((MainActivity) getActivity()).hostComponent.newPrivvyComponent().inject(this);
-        presenter = mSkeletonComponent.presenter();
+        presenter = skeletonComponent.presenter();
     }
 
     @Nullable
@@ -51,7 +51,7 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
         presenter.onDestroyView();
     }
 
-    /* Additional Overriden Contract methods would go here
+    /* Additional overridden Contract methods would go here
     @Override
     void displayNumber(NumberViewModel number) {
         textView.setText(number.value());
