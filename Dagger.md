@@ -79,6 +79,8 @@ ___
 
 The next component in the series of `Subcomponents` you'll come across is the `PrivvyComponent`. This component is in charge of housing all of the various Privvy subcomponents that will be created throughout the application.
 
+The `PrivvyComponent` is a subcomponent of the `HostComponent`, so it can receive dependencies from itself, as well as the `HostComponent` and `ApplicationComponent`.
+
 Here's what the component looks like:
 
 ```java
@@ -118,6 +120,24 @@ public class PrivvyModule {
 ```
 
 It simply provides Privvy subcomponents by taking in a Component.Builder (which Dagger will automatically provide for us), and returns a built instance of that component.
+
+Here's how we can build a new PrivvyComponent and inject an example Privvy subcomponent into a Fragment:
+
+```java
+public class ButtonFragment extends Fragment implements ButtonContract.View {
+
+    @Inject
+    ButtonComponent buttonComponent;
+    
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        ((MainActivity) getActivity()).hostComponent.newPrivvyComponent().inject(this);
+    }
+}
+```
+
+Just like when we built our new `HostComponent` and had to get a reference to its parent, the `ApplicationComponent`, we now have to get a reference to that `HostComponent` to build a new `PrivvyComponent`.
 
 
 
