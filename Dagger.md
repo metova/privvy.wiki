@@ -50,6 +50,26 @@ Also note that it is a `@Subcomponent`, not just a `@Component`. This means that
 
 Lastly, you'll see the `@Subcomponent.Builder` interface. This allows us to provide a custom Builder that can then be used to create our `HostComponent` instance. (Hint: Look back at our `ApplicationComponent` class and you'll see the method `HostComponent.Builder newHost();` which does exactly that.
 
+Here's a small example of how a `HostComponent` might get created:
+
+```java
+public class MainActivity extends AppCompatActivity {
+
+    public HostComponent hostComponent;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        hostComponent = SampleApplication.component.newHost()
+                .hostModule(new HostModule(this))
+                .build();
+
+        setContentView(R.layout.main_activity);
+    }
+}
+```
+
 and its corresponding `HostModule`
 
 ```java
