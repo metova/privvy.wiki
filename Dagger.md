@@ -102,11 +102,13 @@ Likewise, the `PrivvyModule` is also quite simple:
 public class PrivvyModule {
 
     @Provides
+    @PrivvyScope
     NumberComponent provideNumberComponent(NumberComponent.Builder builder) {
         return builder.numberModule(new NumberModule()).build();
     }
 
     @Provides
+    @PrivvyScope
     ButtonComponent provideButtonComponent(ButtonComponent.Builder builder) {
         return builder.buttonModule(new ButtonModule()).build();
     }
