@@ -74,6 +74,21 @@ As you can see, to create our new `HostComponent` and assign `MainActivity` as t
 
 ***Note*** - Take a look at the `HostModule` implementation to see how we provide the Activity to other subcomponents. The `YokeModule` houses Yoke implementations that communicate between Privvy Presenters within a Host.
 
+___
+#PrivvyComponent#
+
+The last component in the series of `Subcomponents` you'll come across is the `PrivvyComponent`:
+
+```java
+@PrivvyScope
+@Subcomponent(modules = PrivvyModule.class)
+public interface PrivvyComponent {
+
+    void inject(ButtonFragment fragment);
+
+    void inject(NumberFragment fragment);
+}
+```
 
 
 
