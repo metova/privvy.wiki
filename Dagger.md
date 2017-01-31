@@ -137,7 +137,11 @@ public class ButtonFragment extends Fragment implements ButtonContract.View {
 }
 ```
 
-Just like when we built our new `HostComponent` and had to get a reference to its parent, the `ApplicationComponent`, we now have to get a reference to that `HostComponent` to build a new `PrivvyComponent`.
+Just like when we built our new `HostComponent` and had to get a reference to its parent, the `ApplicationComponent`, we now have to get a reference to that `HostComponent` to build a new `PrivvyComponent`. Once we have that, we can then inject any of the dependencies provided in the `PrivvyModule`
+
+___
+
+## Individual Privvy Implementations ##
 
 
 
