@@ -162,6 +162,35 @@ public interface ButtonComponent {
 }
 ```
 
+This looks quite a bit like `HostComponent` `Subcomponent` we talked about earlier. It has its own `@ButtonScope`, has its own `Subcomponent.Builder`, and has a method `presenter()` which Dagger will implement to provide us an instance of a `ButtonContract.Presenter` that we define in our `ButtonModule` like so: 
+
+```java
+@Module
+public final class ButtonModule {
+
+    public ButtonModule() {
+    }
+
+    @Provides
+    @ButtonScope
+    ButtonContract.Presenter providePresenter(ButtonContract.Interactor interactor, NumberUpdateYoke numberUpdateYoke) {
+        return new ButtonPresenter(interactor, numberUpdateYoke);
+    }
+
+    @Provides
+    @ButtonScope
+    ButtonContract.Interactor provideInteractor(FakeDb fakeDb) {
+        return new ButtonInteractor(fakeDb);
+    }
+
+    @Provides
+    @ButtonScope
+    ButtonContract.Router provideButtonRouter(AppCompatActivity activity) {
+        return new ButtonRouter(activity);
+    }
+
+}
+```
 
 
 
