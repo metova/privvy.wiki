@@ -77,7 +77,9 @@ As you can see, to create our new `HostComponent` and assign `MainActivity` as t
 ___
 ##PrivvyComponent##
 
-The last component in the series of `Subcomponents` you'll come across is the `PrivvyComponent`:
+The next component in the series of `Subcomponents` you'll come across is the `PrivvyComponent`. This component is in charge of housing all of the various Privvy subcomponents that will be created throughout the application.
+
+Here's what the component looks like:
 
 ```java
 @PrivvyScope
@@ -114,6 +116,8 @@ public class PrivvyModule {
     }
 }
 ```
+
+It simply provides Privvy subcomponents by taking in a Component.Builder (which Dagger will automatically provide for us), and returns a built instance of that component.
 
 
 
