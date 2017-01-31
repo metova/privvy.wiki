@@ -119,7 +119,7 @@ public class PrivvyModule {
 }
 ```
 
-It simply provides Privvy subcomponents by taking in a Component.Builder (which Dagger will automatically provide for us), and returns a built instance of that component.
+It simply provides Privvy subcomponents by taking in a Component.Builder (which Dagger will automatically provide for us since we listed those subcomponents in the @Module annotation at the top of the class), and returns a built instance of that component.
 
 Here's how we can build a new PrivvyComponent and inject an example Privvy subcomponent into a Fragment:
 
