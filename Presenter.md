@@ -6,6 +6,7 @@ This is the minimal amount of code that goes into a Presenter:
 ```java
 class SkeletonPresenter extends BasePresenter<SkeletonContract.View, SkeletonContract.Interactor> implements SkeletonContract.Presenter {
 
+    //This can also be injected
     SkeletonMapper mapper;
 
     SkeletonPresenter(SkeletonContract.Interactor interactor) {
@@ -17,18 +18,57 @@ class SkeletonPresenter extends BasePresenter<SkeletonContract.View, SkeletonCon
     //calls setView(). Subscriptions are required to react to the Observables coming back from the Interactor
     @Override
     protected void setupSubscriptions() {
-        /*
-        addSubscriptions(
-                getInteractor().getNumber().subscribe(this::displayNumber)
-        );
-        */
+        //no op
+    }
+}
+```
+
+Because the skeleton doesn't give us much, here is an example Presenter from the Sample:
+
+```java
+class NumberPresenter extends BasePresenter<NumberContract.View, NumberContract.Interactor> implements NumberContract.Presenter {
+
+    //Used to interact with other components
+    private NumberUpdateYoke numberUpdateYoke;
+
+    private NumberMapper mapper;
+
+    NumberPresenter(NumberContract.Interactor interactor, NumberUpdateYoke numberUpdateYoke) {
+        super(interactor);
+        this.numberUpdateYoke = numberUpdateYoke;
+        this.mapper = new NumberMapper();
     }
 
-    //Other methods denoted in the SkeletonContract.Presenter would go here
-    //For example:
-    /* @Override
-    public void displayNumber(Number number) {
-        getView().displayNumber(mapper.map(number));
-    } */
+    @Override
+    protected void setupSubscriptions() {
+        //BasePresenter method
+        addSubscriptions(
+                //These are all "upstream" subscriptions, coming from events in the data layer, propagating upwards
+                getInteractor().getNumber().subscribe(this::onNumberUpdated),
+                getInteractor().onNumberUpdated().subscribe(this::onNumberUpdated),
+                numberUpdateYoke.onNumberChanged().subscribe(getView()::updateFontSize)
+        );
+    }
+
+    // The Contract method that responds to upstream events
+    @Override
+    public void onNumberUpdated(Number number) {
+        Timber.d("Number updated to: %d", number.value);
+        if (number.value > 10) {
+            //Flowing back downstream, because we desire to route to a new View
+            getInteractor().incrementNumberBy(-10);
+            getInteractor().navigateToList();
+        } else {
+            getView().display(mapper.map(number));
+        }
+    }
+
+    // The Contract method that responds to downstream events from the View
+    @Override
+    public void incrementNumberBy() {
+        Timber.d("Incrementing number by 10");
+        getInteractor().incrementNumberBy(10);
+    }
+
 }
 ```
