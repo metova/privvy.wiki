@@ -44,7 +44,7 @@ public interface HostComponent {
 }
 ```
 
-The HostComponent is similar to the `ApplicationComponent` with a couple extra features. First off, instead of the `@Singleton` scope, you can see that it has a `@HostScope`. Any provides method in the `HostModule` or `YokeModule` annotated with `@HostScope` will return the same instance during the HostComponent's lifecycle.
+The HostComponent is similar to the `ApplicationComponent` with a couple extra features (ignore `PrivvyComponent newPrivvyComponent();` for now, we'll come back to that later). First off, instead of the `@Singleton` scope, you can see that it has a `@HostScope`. Any provides method in the `HostModule` or `YokeModule` annotated with `@HostScope` will return the same instance during the HostComponent's lifecycle.
 
 Also note that it is a `@Subcomponent`, not just a `@Component`. This means that the `HostComponent` inherits all of the dependencies of it's parent (in this case `ApplicationComponent`).
 
