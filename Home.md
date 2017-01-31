@@ -13,4 +13,4 @@ With Privvy, we can migrate all of our business logic out of our views and unit 
 
 It looks like this (sans the Mapper and ViewModel, which are critical, but don't affect the design of the diagram):
 
-<img src="https://github.com/metova/Privvy/blob/master/ArchitectureDiagram.png" alt="Architecture" align='center'>
+<img src="https://github.com/metova/Privvy/blob/master/ArchitectureDiagram%20(1).png" alt="Architecture" align='center'>
