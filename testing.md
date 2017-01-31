@@ -27,3 +27,5 @@ public class ButtonInteractorTest {
     }
 }
 ```
+
+This is a very simple unit test, but if done correctly, most of your Privvy implementation unit tests should be able to be as clean and simple as this. External dependencies can be mocked and each method can be tested with all of the possible edge cases accounted for.
