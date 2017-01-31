@@ -72,7 +72,7 @@ public class MainActivity extends AppCompatActivity {
 
 As you can see, to create our new `HostComponent` and assign `MainActivity` as the Host of our Privvy subcomponents, we first get a reference to our `ApplicationComponent` and call `newHost` which returns us our `HostComponent.Builder` we just talked about. Then we create a new HostModule and pass `this` as the Host, and build our `HostComponent`. We can now inject MainActivity as the Host to future Privvy subcomponents.
 
-***Note*** - Take a look at the `HostModule` implementation to see how we provide the Activity to other subcomponents.
+***Note*** - Take a look at the `HostModule` implementation to see how we provide the Activity to other subcomponents. The `YokeModule` houses Yoke implementations that communicate between Privvy Presenters within a Host.
 
 
 
