@@ -28,7 +28,7 @@ interface SkeletonContract extends Contract {
         //Interactor methods
     }
 
-    interface Router {
+    interface Router extends Contract.Router {
         //Router methods
     }
 
