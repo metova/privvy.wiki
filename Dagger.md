@@ -19,7 +19,7 @@ public interface ApplicationComponent {
 
 The role of Dagger starts in the `ApplicationComponent`. It is instantiated in the `Application` subclass of your project, and it has the `@Singleton` scope. Provider methods in the Application module scoped with `@Singeleton` will return the same instance of that object throughout the Application lifecycle.
 
-Note the method `HostComponent.Builder newHost();` This is crucial for setting up our `HostComponent` which we will talk about later. The ApplicationComponent can also provide external dependencies, such as a Database, API Service, etc that you may want to inject into your Privvy Interactors.
+Note the method `HostComponent.Builder newHost();` This is crucial for setting up our `HostComponent` which we will talk about later. Along with a `HostComponent.Builder`, the ApplicationComponent provides external dependencies, such as a Database, API Service, etc that you may want to inject into your Privvy Interactors or other areas of your application.
 
 ___
 
