@@ -23,7 +23,7 @@ public class SkeletonFragment extends Fragment implements SkeletonContract.View 
         super.onCreate(savedInstanceState);
 
         //The MainActivity is whoever the Host to this Fragment is
-        ((MainActivity) getActivity()).hostComponent.privvyComponent().inject(this);
+        ((MainActivity) getActivity()).hostComponent.newPrivvyComponent().inject(this);
         presenter = mSkeletonComponent.presenter();
     }
 
