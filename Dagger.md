@@ -189,7 +189,7 @@ public final class ButtonModule {
 }
 ```
 
-The ButtonModule provides all of the individual pieces of the Privvy implementation (besides the `View`) and pulls in necessary external dependencies (notice how it relies on dependencies both from the `HostComponent` and `ApplicationComponent`. Provide methods in these modules should return have the Contract interface as their return type and return an implementation of that interface. This will aid when we get into testing as it greatly reduces coupling to specific implementations.
+The ButtonModule provides all of the individual pieces of the Privvy implementation (besides the `View`) and pulls in necessary external dependencies (notice how it relies on dependencies both from the `HostComponent` and `ApplicationComponent`. Provide methods in these modules should have the Contract interface as their return type and return an implementation of that interface. This will aid when we get into testing as it greatly reduces coupling to specific implementations.
 
 
 
