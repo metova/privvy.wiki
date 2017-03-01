@@ -4,7 +4,7 @@ Privvy Components don't always exist in a vacuum, however much we would like the
 
 Enter: Yokes, which is a name referring to "the wooden crosspiece that harnesses two animals together". Yokes are simply wrappers for RxJava PublishSubjects (or [PublishRelay](https://github.com/JakeWharton/RxRelay), as we're using). Yokes are injected into the Presenters of the communicating Privvy Components, and behave much like a message queue. 
 
-Yokes are given a separate name because of how limited they're designed to be. Yokes should map to single methods within Presenters and serve only 1 purpose, with no reuse in other areas of the application -- as far away from a Bus implementation as possible. 
+Yokes are given a separate name because of how limited they're designed to be. Yokes should map to single methods within Presenters and serve only 1 purpose, with no reuse in other areas of the application -- as far away from a Bus implementation as possible. Yokes also are only designed for interactions ABOVE the data layer. If two Fragments need to interact, but data needs to change, then the normal flow of operations applies.
 
 Sample:
 
